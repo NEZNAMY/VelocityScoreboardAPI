@@ -130,5 +130,6 @@ jobs:
             26.1.2
             26.2
             26.3
+            26.4
           java: 25
           fail-mode: fail
