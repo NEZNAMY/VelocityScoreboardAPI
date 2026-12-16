@@ -96,7 +96,7 @@ public class VelocityScoreboardAPI implements ScoreboardEventSource {
             }
         } catch (NoSuchFieldError e) {
             LoggerManager.log(Level.ERROR,"<red>" + "-".repeat(80));
-            LoggerManager.log(Level.ERROR,"<red>The plugin requires Velocity 4.3.2-SNAPSHOT build #54 and up to work.");
+            LoggerManager.log(Level.ERROR,"<red>The plugin requires Velocity 4.4.1 and up to work.");
             LoggerManager.log(Level.ERROR,"<red>" + "-".repeat(80));
             return;
         }

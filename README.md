@@ -17,7 +17,7 @@ Please add the plugin to your Velocity server's plugins folder. Make sure you ar
 
 ### Requirements
 * Java 25+
-* 4.3.2-SNAPSHOT build 54+
+* Velocity 4.4.1+
 
 ## Developers
 VelocityScoreboardAPI is available [on Maven](https://repo.william278.net/#/releases/net/william278/velocityscoreboardapi/). You can browse the Javadocs [here](https://repo.william278.net/javadoc/releases/net/william278/velocityscoreboardapi/latest).
